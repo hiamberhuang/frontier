@@ -1,0 +1,40 @@
+{
+  "coverage": "November 27, 2026 · Pacific time · 5 selected updates",
+  "stories": [
+    {
+      "title": "Liquid AI announces d1.3-ultra",
+      "summary": "Liquid AI announced d1.3-ultra, describing it as a recursively improved successor to d1-ultra and reporting gains in its internal evaluations. The announcement also cites a Decision Index result.",
+      "insight": "Compare decision quality and handling of uncertainty on real lead classification, ranking or rule-based tasks.",
+      "post_url": "https://x.com/liquidai/status/2126374995399975380",
+      "source_url": "https://x.com/liquidai/status/2126374995399975380"
+    },
+    {
+      "title": "Case study: Scaler uses voice agents for learner counselling",
+      "summary": "Sarvam published a Scaler case study covering programme explanations, learner intent and qualification in Hindi, English and mixed-language conversations. The vendor case reports about 200,000 unique learner interactions over three months.",
+      "insight": "Separate call attempts, unique conversations and conversions when evaluating an acquisition workflow.",
+      "post_url": "https://x.com/SarvamAI/status/2126265325008404636",
+      "source_url": "https://www.sarvam.ai/stories/scaler"
+    },
+    {
+      "title": "Tencent highlights local GGUF deployment for Hy-MT3",
+      "summary": "Tencent announced GGUF availability for its Hy-MT3-30B-A3B translation model, covering 102 languages with multiple quantization options for llama.cpp. Its roughly 3B active parameters do not remove the need to store the full quantized model.",
+      "insight": "Compare terminology, formatting constraints, memory use and speed on real multilingual copy.",
+      "post_url": "https://x.com/TencentHunyuan/status/2126261924803535020",
+      "source_url": "https://huggingface.co/tencent/Hy-MT3-30B-A3B-GGUF"
+    },
+    {
+      "title": "Hugging Face joins the Halo post-training competition",
+      "summary": "Hugging Face announced two Halo competition tracks for post-trained models and Hugging Face ecosystem integrations. The online event runs December 1–10; advertised compute and prize amounts are event-wide pools.",
+      "insight": "Look for public tasks, training methods and reproducible results when assessing useful approaches.",
+      "post_url": "https://x.com/huggingface/status/2126319136766611630",
+      "source_url": "https://x.com/huggingface/status/2126319136766611630"
+    },
+    {
+      "title": "Creator showcase: Kling 4.0 HDR output",
+      "summary": "Kling shared creator examples of 10-bit HDR video output in 4K and 1080p. The post showcases an existing capability rather than announcing a new model release.",
+      "insight": "Evaluate colour management, distribution-platform compression and playback conditions alongside prompt adherence.",
+      "post_url": "https://x.com/Kling_ai/status/2126356576370049444",
+      "source_url": "https://x.com/Kling_ai/status/2126356576370049444"
+    }
+  ]
+}
