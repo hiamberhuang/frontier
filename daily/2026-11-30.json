@@ -1,0 +1,33 @@
+{
+  "coverage": "November 27–28, 2026 · Pacific time · 4 selected updates",
+  "stories": [
+    {
+      "title": "OpenRouter breaks down falling effective token costs",
+      "summary": "OpenRouter attributed an 83% year-to-date decline in effective token prices on its platform mainly to better caching and a shift toward cheaper open-weight models. This describes its traffic mix, rather than an industry-wide list-price cut.",
+      "insight": "Track cache hits, model assignment and total cost per completed task alongside token list prices.",
+      "post_url": "https://x.com/OpenRouter/status/2126685067229769892",
+      "source_url": "https://x.com/OpenRouter/status/2126685067229769892"
+    },
+    {
+      "title": "An experimental skill scopes deep research by coding agents",
+      "summary": "Philipp Schmid shared an experimental deep-research skill for Gemini 4 Neon. It separates simple questions from broader multi-angle work, caps search and browsing steps, and prioritizes primary documents and PDFs.",
+      "insight": "Specify scope, evidence requirements and stopping conditions before judging a market-research report.",
+      "post_url": "https://x.com/_philschmid/status/2126312943520243885",
+      "source_url": "https://x.com/_philschmid/status/2126312943520243885"
+    },
+    {
+      "title": "Demo: generating a poster through deterministic Python",
+      "summary": "Philipp Schmid demonstrated a Gemini code-to-poster workflow using a skill by fofr. He states the output is rendered with deterministic Python, without an image-generation model. The post is a workflow demonstration, not a general design-quality benchmark.",
+      "insight": "Test revisions with fixed copy, brand colours and dimensions, including typography, wrapping and export quality.",
+      "post_url": "https://x.com/_philschmid/status/2126383425858789528",
+      "source_url": "https://x.com/_philschmid/status/2126383425858789528"
+    },
+    {
+      "title": "Research spotlight: Test-time Baking for view synthesis",
+      "summary": "NVIDIA AI highlighted Test-time Baking, which fits cross-view information into lightweight networks to keep rendering work stable as input views increase. Its project provides paper, code, models and a demo; the post is a research spotlight rather than a first paper release.",
+      "insight": "Compare reconstruction time, rendering rate and visual detail for multi-view product or space presentations.",
+      "post_url": "https://x.com/NVIDIAAI/status/2126390108555489431",
+      "source_url": "https://test-time-baking.github.io/"
+    }
+  ]
+}
