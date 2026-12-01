@@ -1,0 +1,40 @@
+{
+  "coverage": "November 29, 2026 · Pacific time · 5 selected updates",
+  "stories": [
+    {
+      "title": "Research spotlight: FiatLux relights existing video",
+      "summary": "FiatLux uses lightgrams to preview lighting changes and condition relit video generation, studying light types, trajectories and temporal consistency. The paper was submitted November 26; this is a later X research share.",
+      "insight": "Assess whether product footage can change mood while retaining material appearance, shadows and temporal stability.",
+      "post_url": "https://x.com/_akhaliq/status/2127282105625571386",
+      "source_url": "https://arxiv.org/abs/2611.35735"
+    },
+    {
+      "title": "Tutorial: Mistral demonstrates Managed Agents",
+      "summary": "Mistral shared a tutorial on agent components, building with its Agents SDK, and a Large 4 agent working on a security-flaw task. Managed Agents remains in public preview; the post is a tutorial rather than a first launch.",
+      "insight": "Evaluate failure handling, human review and task records alongside the quality of a single demonstration.",
+      "post_url": "https://x.com/MistralAI/status/2126964391413252367",
+      "source_url": "https://www.youtube.com/watch?v=GwU67Vajviw"
+    },
+    {
+      "title": "Research spotlight: MaLiang renders playable worlds from maps",
+      "summary": "MaLiang conditions a video model on per-pixel integer maps describing scenes, characters and effects. Game rules edit the maps and the model renders them. The paper was submitted November 26 and shared on X on November 29.",
+      "insight": "For interactive prototypes, examine alignment between game state and rendered characters, actions and effects.",
+      "post_url": "https://x.com/_akhaliq/status/2127282874491822189",
+      "source_url": "https://arxiv.org/abs/2611.35782"
+    },
+    {
+      "title": "Research spotlight: faster sampling with seed fidelity",
+      "summary": "Decide-then-Render makes early composition decisions at low resolution before continuing at full resolution, aiming to preserve the reference seed’s subject and layout. The paper predates this X share; gains depend on the model and baseline.",
+      "insight": "Measure agreement between fast previews and final renders as well as generation speed.",
+      "post_url": "https://x.com/_akhaliq/status/2127283731304259771",
+      "source_url": "https://arxiv.org/abs/2611.30728"
+    },
+    {
+      "title": "Sakana AI announces a defense and intelligence subsidiary",
+      "summary": "Sakana AI announced Sakana Defense, established November 27 to focus on defense and intelligence. The announcement emphasizes engineering, governance and information security. Its November 30 Japan publication falls on the covered Pacific day.",
+      "insight": "Watch how AI companies organize delivery, governance and data handling for specialized enterprise customers.",
+      "post_url": "https://x.com/SakanaAILabs/status/2127222321589153851",
+      "source_url": "https://sakana.ai/sakana-defense/"
+    }
+  ]
+}
