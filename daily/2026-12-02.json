@@ -1,0 +1,75 @@
+{
+  "coverage": "November 30, 2026 · Pacific time",
+  "stories": [
+    {
+      "title": "Mistral releases Clipstral for multimodal retrieval",
+      "summary": "Clipstral is a roughly 1.2B-parameter open-weight model that embeds images, video and multilingual text in a shared space for retrieval, classification and collection curation.",
+      "insight": "Test text-to-video retrieval, visual similarity and duplicate detection on a real creative library.",
+      "post_url": "https://x.com/MistralAI/status/2127405079850271079",
+      "source_url": "https://mistral.ai/news/mistral-multimodal-embed/"
+    },
+    {
+      "title": "Qwen introduces Audio-3.1-Live for conversation and tasks",
+      "summary": "The full-duplex speech service can connect to custom backend models or business agents. Conversation can continue while tasks run, with spoken progress and results.",
+      "insight": "Evaluate interruption handling, waiting behavior, progress updates and handoff from tool results to conversation.",
+      "post_url": "https://x.com/Alibaba_Qwen/status/2127335657353969688",
+      "source_url": "https://docs.qwencloud.com/models/qwen-audio-3-1-live"
+    },
+    {
+      "title": "Tencent highlights Hy3D 3.6 for professional creation",
+      "summary": "Tencent highlighted Hy3D 3.6’s geometry, detail and PBR materials for characters, clothing and complex props, with Tencent Cloud API access and product integrations.",
+      "insight": "Use one concept image to inspect silhouette, occlusion, topology and materials, including manual cleanup time.",
+      "post_url": "https://x.com/TencentHunyuan/status/2127381848011731395",
+      "source_url": "https://www.tencentcloud.com/document/product/1300/86390"
+    },
+    {
+      "title": "Follow-up: Liquid d1.3-ultra reaches OpenRouter",
+      "summary": "Liquid AI announced d1.3-ultra availability on OpenRouter after the model’s earlier release. The new development is the distribution channel.",
+      "insight": "Compare decision quality, total costs and error types within an existing multi-model workflow.",
+      "post_url": "https://x.com/LiquidAI/status/2127559635133448194",
+      "source_url": "https://openrouter.ai/liquid/d1.3-ultra"
+    },
+    {
+      "title": "Sakana explores separate short- and long-term memory",
+      "summary": "Sakana introduced the Continuous Memory Machine’s separate memory representations and Plastic CTM’s adaptive weights, alongside research code.",
+      "insight": "Examine the memory and adaptation tasks used in evaluation; architecture research is distinct from a ready-made agent memory feature.",
+      "post_url": "https://x.com/SakanaAILabs/status/2127383746383130663",
+      "source_url": "https://pub.sakana.ai/cmm/"
+    },
+    {
+      "title": "Research spotlight: SANA-Video 2.5 adds synchronized audio",
+      "summary": "SANA-Video 2.5 studies hybrid linear attention and few-step distillation for 5–15-second video with synchronized sound. The paper was submitted November 27 and later shared on X.",
+      "insight": "Assess audiovisual alignment and separate hardware-specific research timing from deployment performance.",
+      "post_url": "https://x.com/_akhaliq/status/2127325016010400189",
+      "source_url": "https://arxiv.org/abs/2611.37711"
+    },
+    {
+      "title": "Research spotlight: agentic memory for long video",
+      "summary": "Agentic LongLive asynchronously maintains text and image memory for people, objects and scenes on separate compute resources. The November 25 paper studies consistency across long interactive stories.",
+      "insight": "Inspect recurring characters, products and locations alongside the extra compute required.",
+      "post_url": "https://x.com/_akhaliq/status/2127492766620139744",
+      "source_url": "https://arxiv.org/abs/2611.34907"
+    },
+    {
+      "title": "Amodei proposes AI legislation principles and discloses a training delay",
+      "summary": "Dario Amodei outlined legislative proposals, including limits on recursive self-improvement, and said Anthropic delayed its next model’s pretraining by at least six weeks.",
+      "insight": "Distinguish voluntary company measures, proposed policy and enacted rules when tracking model roadmaps.",
+      "post_url": "https://x.com/darioamodei/status/2127395811915145423",
+      "source_url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    },
+    {
+      "title": "OpenRouter reports a daily spending lead for Google",
+      "summary": "OpenRouter said users spent more on Google models than Anthropic’s on the previous day for the first time in 2026. This is a single platform’s daily spending metric.",
+      "insight": "Treat platform spending as an adoption signal, then evaluate quality and cost on your own tasks.",
+      "post_url": "https://x.com/OpenRouter/status/2127441848339988867",
+      "source_url": "https://x.com/OpenRouter/status/2127441848339988867"
+    },
+    {
+      "title": "Runway previews a catalog-scale campaign workshop",
+      "summary": "Runway announced a December 17 webinar to build a catalog-wide campaign-asset tool with Model Router and Recipes on Runway Dev. This is an upcoming workshop.",
+      "insight": "Prepare product images, brand constraints and output requirements to assess consistency and review at scale.",
+      "post_url": "https://x.com/runwayml/status/2127446067298152802",
+      "source_url": "https://go.runwayml.com/practical-use-case-api"
+    }
+  ]
+}
