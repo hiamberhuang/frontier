@@ -1,0 +1,75 @@
+{
+  "coverage": "December 2, 2026 · Pacific time",
+  "stories": [
+    {
+      "title": "Dots expands to Plus and more regions",
+      "summary": "OpenAI is rolling out dots to Plus in supported regions and expanding access to the EEA, UK and Switzerland. An Activity view makes ongoing work more visible. Access and usage remain subject to plan and workspace settings.",
+      "insight": "A useful test is a recurring monitoring task with clear evidence, progress visibility and human decisions.",
+      "post_url": "https://x.com/OpenAI/status/2128136924430991456",
+      "source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+    },
+    {
+      "title": "Salesforce brings CRM workflows into ChatGPT and dots",
+      "summary": "An enhanced Salesforce plugin, now in beta, adds sales, marketing and revenue operations workflows to ChatGPT and dots. Connected-account permissions, business rules and approvals govern actions; Slack Voice remains a roadmap item.",
+      "insight": "The practical value is connecting customer context, drafts, record updates and approvals in one workflow.",
+      "post_url": "https://x.com/OpenAI/status/2128235894683648028",
+      "source_url": "https://openai.com/index/expanding-our-salesforce-partnership/"
+    },
+    {
+      "title": "Gemini 4 Live brings faster speech and live translation",
+      "summary": "Google announced Gemini 4 Live and Live Translate. It reports over a threefold improvement in time to first audio versus 3.8 Live, translation across 70-plus languages and over 2,000 preset voices for developers. Rollout varies by product.",
+      "insight": "For customer service or multilingual meetings, test latency, interruption recovery and terminology on real tasks.",
+      "post_url": "https://x.com/Google/status/2128176089730257358",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    },
+    {
+      "title": "Devin connects AWS Transform to production engineering",
+      "summary": "Devin is now integrated into AWS Transform to work from transformed code and reports, address build and runtime issues, and prepare tests and deployment infrastructure. Changes arrive as reviewable pull requests; engineers control merging and deployment.",
+      "insight": "Enterprise agents need verifiable changes and test evidence, alongside task execution.",
+      "post_url": "https://x.com/cognition/status/2128278587392262504",
+      "source_url": "https://devin.ai/blog/devin-in-aws-transform"
+    },
+    {
+      "title": "Step 5 arrives on Together AI",
+      "summary": "Together AI now serves StepFun Step 5, a 600B MoE model with about 27B active parameters, a one-million-token context window, and text-and-image input with text output. Reported performance gains are vendor evaluations.",
+      "insight": "Compare completion quality, output length and retries on an existing agent workload.",
+      "post_url": "https://x.com/togethercompute/status/2128287507166933280",
+      "source_url": "https://www.together.ai/models/step-5"
+    },
+    {
+      "title": "Research share: WeGen2 unifies generation and editing in pixel space",
+      "summary": "WeGen2 puts text, reference images and previous outputs into a shared context for image generation, editing and composition. Its paper was submitted December 1 and shared on X December 2; the project links paper, code and weights.",
+      "insight": "Test product identity, typography and layout over repeated edits rather than judging selected gallery examples.",
+      "post_url": "https://x.com/_akhaliq/status/2128218717779902605",
+      "source_url": "https://huggingface.co/GrayShine/WeGen2"
+    },
+    {
+      "title": "Gemini 4 Neon is now available in Notion",
+      "summary": "Notion announced availability of Gemini 4 Neon, highlighting technical and non-technical writing. This is a new distribution update inside Notion, rather than the model’s original launch.",
+      "insight": "Compare revisions and factual fidelity on existing project documents and brand copy.",
+      "post_url": "https://x.com/NotionHQ/status/2128205692544934250",
+      "source_url": "https://x.com/NotionHQ/status/2128205692544934250"
+    },
+    {
+      "title": "Vercel MCP adds AI Gateway tools",
+      "summary": "Guillermo Rauch announced AI Gateway tools in Vercel MCP, extending connected coding agents with generation capabilities. The post’s examples involving MCP Events callbacks and scheduled batch inference describe future possibilities.",
+      "insight": "The workflow opportunity is linking diagnostics, application changes and generated assets while tracking cost and outputs.",
+      "post_url": "https://x.com/rauchg/status/2128193805446746423",
+      "source_url": "https://vercel.com/docs/agent-resources/vercel-mcp/tools"
+    },
+    {
+      "title": "AWS AI Factories brings frontier-model inference on premises",
+      "summary": "AWS announced Anthropic and OpenAI model inference through Bedrock in customers’ own data centers using managed AI Factories. Model availability varies by geography; this is a managed deployment offering.",
+      "insight": "For data-boundary requirements, compare deployment location, operating responsibility and compatibility with existing APIs.",
+      "post_url": "https://x.com/OpenAI/status/2128193948124619259",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/"
+    },
+    {
+      "title": "Anthropic studies how AI use relates to wellbeing",
+      "summary": "A paid observational study surveyed about 2,000 Claude users and followed up with roughly 600 after six months. More intentional use was associated with higher wellbeing, while usage quantity explained less. The study cannot establish causality.",
+      "insight": "AI adoption measures should include task purpose, independent judgment and skill development alongside usage.",
+      "post_url": "https://x.com/AnthropicAI/status/2128191064435802542",
+      "source_url": "https://www.anthropic.com/research/wellbeing-ai-use"
+    }
+  ]
+}
