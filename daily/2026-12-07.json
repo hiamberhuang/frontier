@@ -1,0 +1,75 @@
+{
+  "coverage": "December 4–5, 2026 · Pacific time · weekend edition",
+  "stories": [
+    {
+      "title": "OpenAI and Anthropic clarify cryptography findings",
+      "summary": "In a December 5 joint statement, the labs say tests of unreleased models separately uncovered mathematical weaknesses in some internet cryptography. They say NIST post-quantum standards are unaffected and the findings pose no immediate public threat. Their own migrations are being accelerated into the first half of 2027.",
+      "insight": "Distinguish research findings, affected implementations and concrete migration plans when reporting the development.",
+      "post_url": "https://x.com/AnthropicAI/status/2129264898932899987",
+      "source_url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+      "title": "Aside 2.0 makes browser-agent activity visible",
+      "summary": "Aside began its phased 2.0 rollout on December 4. Browser updates include Agent Activity, reusable sub-profiles and expanded sync for chat history and memory. The cloud-based Aside Agent is rolling out through an Early Access Program.",
+      "insight": "For multi-account operations, inspect task visibility, account separation and how work is handed back to a person.",
+      "post_url": "https://x.com/hyojun_at/status/2129023065740939336",
+      "source_url": "https://aside.com/changelog/261204"
+    },
+    {
+      "title": "Sarvam demonstrates voice cloning across Studio and API",
+      "summary": "Sarvam’s December 4 walkthrough shows creating a voice clone from a short browser recording and reusing it for speech synthesis or dubbing. Content Studio and the API share a workspace voice library across Indian languages and English. This is a workflow demonstration.",
+      "insight": "Compare pronunciation, delivery and voice identity across language versions using the same authorized recording.",
+      "post_url": "https://x.com/SarvamAI/status/2128770604476371279",
+      "source_url": "https://www.sarvam.ai/voice-cloning"
+    },
+    {
+      "title": "Tinsel Alpha offers a free preview for focused tasks",
+      "summary": "OpenRouter introduced Tinsel Alpha on December 4, an anonymous preview model for focused coding, tool calls and document extraction with roughly a one-million-token context window. It is currently free; the provider may retain prompts and outputs under the Stealth terms.",
+      "insight": "Start with public test inputs and measure completion quality, retries and total elapsed time.",
+      "post_url": "https://x.com/OpenRouter/status/2129023077044670466",
+      "source_url": "https://openrouter.ai/stealth/tinsel-alpha"
+    },
+    {
+      "title": "Grok Build adds a post-quantum migration project",
+      "summary": "A December 4 Grok Build release adds a Post-Quantum Upgrade Project that coordinates audits, prioritizes migration work and opens pull requests. Updated security agents can inspect diffs and repositories. Engineering teams still need to review and validate the proposed changes.",
+      "insight": "The product shift is from security advice to a migration workflow with reviewable engineering outputs.",
+      "post_url": "https://x.com/build/status/2129007832523792545",
+      "source_url": "https://grok.com/news/post-quantum-migration-with-grok-build"
+    },
+    {
+      "title": "Ivy targets accented conversational speech",
+      "summary": "Velvet introduced Ivy on December 4, focusing on accented English and regional vocabulary. Its duplex design supports listening, speaking and tool use together, and the company is offering enterprise deployments. Performance descriptions are the developer’s own research claims.",
+      "insight": "Evaluate accents, background noise and interruption recovery alongside standard speech.",
+      "post_url": "https://x.com/lrmantovani_/status/2128882099813802071",
+      "source_url": "https://velvetlab.ai/blog/casual-conversational-models"
+    },
+    {
+      "title": "Amazon FAR-1 unifies robotics modalities",
+      "summary": "Amazon FAR introduced FAR-1 on December 4. Its technical report describes native support for text, images, depth, segmentation and robot actions, alongside world-model capabilities. Reported results are research evaluations rather than proof of performance across all deployments.",
+      "insight": "Watch how shared representations connect perception, reasoning and action, then examine latency and failure handling in real tasks.",
+      "post_url": "https://x.com/largelymfs/status/2128933026751266849",
+      "source_url": "https://far.amazon/FAR_1_tech_report.pdf"
+    },
+    {
+      "title": "Anthropic shares its pretraining loss curve",
+      "summary": "Jared Kaplan’s December 4 article shares Anthropic’s pretraining loss trends and weighs their use in pacing frontier development. It notes limitations around reinforcement-learning gains and metric gaming, and says different labs’ loss scales cannot be compared directly.",
+      "insight": "Model decisions need multiple measures, including task performance and cost, rather than a single training curve.",
+      "post_url": "https://x.com/AnthropicAI/status/2128932614069444731",
+      "source_url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+    },
+    {
+      "title": "Research share: USDCraft v2 learns from simulation failures",
+      "summary": "Shared on X December 4, USDCraft v2 uses a coding agent to generate physics-typed parts and preserve fixes to simulation failures in its harness for later objects. The paper was submitted December 2.",
+      "insight": "Simulation assets need stable contact and deformation behavior in addition to plausible appearance.",
+      "post_url": "https://x.com/_akhaliq/status/2128906109482082545",
+      "source_url": "https://arxiv.org/abs/2612.03411"
+    },
+    {
+      "title": "Claude centralizes updates and lists file-check hooks",
+      "summary": "A December 4 post points to Claude’s unified changelog. Its entry for that day lists file checks in beta for Inference hooks, allowing an organization’s endpoint to deny covered uploads before Claude stores them.",
+      "insight": "A unified change record helps teams track availability and scope without piecing together scattered announcements.",
+      "post_url": "https://x.com/addyosmani/status/2129109534765703570",
+      "source_url": "https://claude.com/changelog"
+    }
+  ]
+}
