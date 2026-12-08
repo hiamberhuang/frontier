@@ -1,0 +1,54 @@
+{
+  "coverage": "December 6, 2026 · Pacific time · 7 selected updates",
+  "stories": [
+    {
+      "title": "MiniMax open-sources MFlashKV for SSD-backed KV cache",
+      "summary": "MiniMax’s December 6 post describes moving much of the KV cache to SSDs and prefetching blocks before they are needed. It reports 39% higher output throughput in one M4 replay versus an all-HBM cache. The repository provides CUDA and Ascend paths; the speedup is a specific test result.",
+      "insight": "Long-running agents depend on cache capacity, concurrency and data movement as well as model pricing.",
+      "post_url": "https://x.com/MiniMax_AI/status/2129781908368441380",
+      "source_url": "https://github.com/MiniMax-AI/MFlashKV"
+    },
+    {
+      "title": "Datasette Apps turns queries into interactive applications",
+      "summary": "Simon Willison’s December 6 demo shows HTML/JavaScript applications living inside Datasette and querying its data. The project uses a sandbox, data allow-lists and the current actor’s permissions. This is a workflow demonstration rather than a claim that the plugin first launched that day.",
+      "insight": "Existing tables can become filters, dashboards or exploration tools while keeping data access explicit.",
+      "post_url": "https://x.com/simonw/status/2129697003789779187",
+      "source_url": "https://github.com/datasette/datasette-apps"
+    },
+    {
+      "title": "Research share: video generation helps match 3D shapes",
+      "summary": "Shared on X December 6, Generate, Track, Match repurposes video-model temporal coherence for dense 3D correspondence. It generates transitions, tracks projected points and maps them back to geometry, without correspondence-specific training, supporting meshes and point clouds.",
+      "insight": "Potential applications include matching parts across non-rigid assets, but benchmark results still need production validation.",
+      "post_url": "https://x.com/_akhaliq/status/2129848294541340913",
+      "source_url": "https://arxiv.org/abs/2612.05610"
+    },
+    {
+      "title": "Research share: PokéWorld tests hours-long game memory",
+      "summary": "Shared December 6, PokéWorld studies whether a video world model preserves early choices and history-dependent events over extended Pokémon Emerald play. It introduces PokéLogic and a three-stage training recipe. This is a research result, not a general-purpose game release.",
+      "insight": "Long-form interactive content needs state and causal consistency across time, beyond locally plausible frames.",
+      "post_url": "https://x.com/_akhaliq/status/2129847956442661374",
+      "source_url": "https://arxiv.org/abs/2612.07628"
+    },
+    {
+      "title": "Together shares its agent-driven inference optimization loop",
+      "summary": "Together’s December 6 NeurIPS presentation revisits Together Compiler, which iteratively changes and measures GPU implementations. The system was published earlier; this is a conference presentation. Reported speedups depend on model, hardware and workload.",
+      "insight": "Optimize measured task latency and cost on real workloads, rather than treating code generation as the endpoint.",
+      "post_url": "https://x.com/togethercompute/status/2129639468793831456",
+      "source_url": "https://www.together.ai/blog/together-compiler-continual-compilation-for-ai-inference"
+    },
+    {
+      "title": "Follow-up: OpenRouter explains its hybrid cryptography support",
+      "summary": "OpenRouter’s December 6 update says its website and API negotiate hybrid X25519MLKEM768 when a TLS 1.3 client offers it, with classical fallback. Stored secrets use 256-bit symmetric encryption. The platform says it is not recommending API-key rotation because of this advisory.",
+      "insight": "Separate transport negotiation, stored-secret protection and client support when reading a provider’s security statement.",
+      "post_url": "https://x.com/OpenRouter/status/2129644438808866853",
+      "source_url": "https://x.com/OpenRouter/status/2129644438808866853"
+    },
+    {
+      "title": "NVIDIA previews Nemotron Decision Models",
+      "summary": "NVIDIA’s December 6 post offers a first look at Nemotron Decision Models from GTC D.C. and says they are coming later in the month. It does not announce general availability, so this is a preview to track.",
+      "insight": "Keep demonstrations, access dates, distribution channels and real-task evaluations distinct.",
+      "post_url": "https://x.com/NVIDIAAI/status/2129634598934151597",
+      "source_url": "https://x.com/NVIDIAAI/status/2129634598934151597"
+    }
+  ]
+}
