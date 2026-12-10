@@ -1,0 +1,75 @@
+{
+  "coverage": "December 8, 2026 · Pacific time",
+  "stories": [
+    {
+      "title": "Nano Banana 3 brings object-level image editing",
+      "summary": "Google introduced Nano Banana 3 with targeted edits, layer separation, transparent backgrounds and improved consistency across revisions. It is rolling out across Google products and partner tools; capabilities and limits vary by surface and plan.",
+      "insight": "Test repeated revisions of a real brand asset, including whether untouched text, layout and product details remain consistent.",
+      "post_url": "https://x.com/GoogleDeepMind/status/2130347348953845824",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+      "title": "ChatGPT dots get their own email addresses",
+      "summary": "Dotmail lets owners email tasks, forward messages or CC their dot without connecting an entire inbox. It is rolling out to Pro and Business, with an Enterprise admin preview; Plus is still coming. Dots can reply to recipients included by their owner.",
+      "insight": "Email becomes a task interface. Recipient selection matters when a workflow includes customers or colleagues.",
+      "post_url": "https://x.com/ChatGPT/status/2130424188087533570",
+      "source_url": "https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email"
+    },
+    {
+      "title": "ElevenAgents adds Memory and Routines",
+      "summary": "ElevenLabs introduced customer context across conversations and triggered follow-up workflows in ElevenAgents. Routines is in public beta; Memory remains in private beta. The features connect conversations with subsequent operational steps.",
+      "insight": "Evaluate the handoff from inquiry to callback, booking or ticket update, while checking access and data-retention settings.",
+      "post_url": "https://x.com/ElevenLabs/status/2130331291375816761",
+      "source_url": "https://elevenlabs.io/blog/memory-and-routines"
+    },
+    {
+      "title": "QuickBooks brings ledger workflows into Claude",
+      "summary": "Intuit and Anthropic launched a QuickBooks plugin for transaction categorization, reconciliation and bill management, adding general-ledger read and write access. It is available on all Claude plans in the US. The separate Accountant Suite plugin is in beta.",
+      "insight": "Business software is bringing executable operations into chat. Review account permissions and approval settings before testing real books.",
+      "post_url": "https://x.com/claudeai/status/2130290328305565878",
+      "source_url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude"
+    },
+    {
+      "title": "v0 CMS beta adds a content dashboard beside the preview",
+      "summary": "v0 announced a CMS beta for editing growing site content through generated forms. Entries are stored as Markdown in the project repository. With Git connected, saves are committed and pushed to a working branch rather than the base branch.",
+      "insight": "A usable content handoff matters after a site is generated: editors need a way to maintain it without repeatedly changing code.",
+      "post_url": "https://x.com/v0/status/2130276389123428529",
+      "source_url": "https://v0.app/docs/cms"
+    },
+    {
+      "title": "Follow-up: Tinsel Alpha is revealed as Muse Ember 1.1",
+      "summary": "Meta released Muse Ember 1.1, identified by Vercel as the model previously offered as Tinsel Alpha. It is free through December 15, then lists input and output at $0.07 and $0.35 per million tokens, with no long-context premium.",
+      "insight": "The new facts are the model identity, availability and pricing. Test recurring subtasks before relying on vendor-reported cost-per-task comparisons.",
+      "post_url": "https://x.com/finkd/status/2130331586524819547",
+      "source_url": "https://research.meta.ai/blog/muse-ember-1-1"
+    },
+    {
+      "title": "Hermes Agent 1.0 unifies desktop, web and cloud",
+      "summary": "Nous Research announced Hermes Agent 1.0.0 and the end of beta. The release redesigns desktop and web interfaces and adds multi-machine group chats, local-to-cloud migration and permissioned desktop access for remote or cloud agents.",
+      "insight": "Cross-device continuity and permission boundaries are practical tests for an always-on agent.",
+      "post_url": "https://x.com/NousResearch/status/2130395444509323555",
+      "source_url": "https://hermesagent.com/"
+    },
+    {
+      "title": "AI-assisted .NET vulnerability research reaches a patch",
+      "summary": "OpenAI and Searchlight Cyber described research into NemesIIS affecting IIS and ASP.NET Framework. Searchlight used Daybreak models, while OpenAI says Codex helped trace impact through Exchange and SharePoint. Microsoft issued a patch on December 8.",
+      "insight": "The meaningful workflow spans discovery, impact validation and coordinated remediation, with security researchers directing the work.",
+      "post_url": "https://x.com/OpenAI/status/2130429982266843333",
+      "source_url": "https://www.slcyber.io/research/nemesiis"
+    },
+    {
+      "title": "AutoSim writes inspectable simulators from data",
+      "summary": "Sakana AI shared AutoSim, an agentic system that proposes and refines executable simulation programs against observations. Scientists can inspect equations, parameters and search history, and steer the process. The project includes code and interactive examples.",
+      "insight": "Scientific agents can produce inspectable computational models, while validation still depends on the domain and held-out data.",
+      "post_url": "https://x.com/SakanaAILabs/status/2130530540944289939",
+      "source_url": "https://pub.sakana.ai/autosim/"
+    },
+    {
+      "title": "Earshot brings local speech transcription to the browser",
+      "summary": "Robert Wittams published Earshot using a quantized browser port of Cohere Transcribe 2 Nano. It supports microphone, media and tab audio with speaker identification, keeping audio on the device. Simon Willison reported trying it on Mobile Safari.",
+      "insight": "This is an application advance after the model release. Check browser compatibility and transcription accuracy on representative audio.",
+      "post_url": "https://x.com/simonw/status/2130396474257309968",
+      "source_url": "https://robert.wittams.com/posts/earshot/"
+    }
+  ]
+}
