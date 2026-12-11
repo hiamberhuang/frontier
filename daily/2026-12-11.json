@@ -1,0 +1,75 @@
+{
+  "coverage": "December 9, 2026 · Pacific time",
+  "stories": [
+    {
+      "title": "Google brings the Gemini agent into Workspace",
+      "summary": "Google began bringing the Gemini agent into Workspace apps for multi-step work across documents, messages and connected tools. Team minis are starting in preview, with personal minis and further collaboration capabilities following in waves.",
+      "insight": "Evaluate a complete workflow such as meeting follow-up or proposal preparation, including permissions, approvals and the final deliverable.",
+      "post_url": "https://x.com/GoogleWorkspace/status/2130672680235942376",
+      "source_url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+    },
+    {
+      "title": "Midjourney V9 becomes the default image model",
+      "summary": "Midjourney released V9 as its default model on December 9. It supports longer prompts, Thinking mode and a new 4K upscaler, with improved text rendering. Its updated edit model emphasizes face and character consistency.",
+      "insight": "Compare a real brand brief across composition, typography and subsequent revisions rather than judging only the first image.",
+      "post_url": "https://x.com/midjourney/status/2130759354194518145",
+      "source_url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version"
+    },
+    {
+      "title": "Claude Explore adds discovery and remixing for artifacts",
+      "summary": "Explore launched in beta on web and desktop, with company pages for Team and Enterprise plus a public gallery. Enterprise access is off by default, and the public page is unavailable in the EU and UK. Users can make their own versions of shared artifacts.",
+      "insight": "Shared calculators and dashboards become easier to find. Check the data and permissions carried into a private copy.",
+      "post_url": "https://x.com/claudeai/status/2130738235211129256",
+      "source_url": "https://claude.com/resources/articles/explore-artifacts"
+    },
+    {
+      "title": "ElevenAI enters early access for notes and dictation",
+      "summary": "ElevenLabs introduced ElevenAI, a desktop app combining meeting notes with dictation across applications, powered by Scribe v3. Access is still early and request-based. The company describes agent-driven follow-up from meeting records as a next step.",
+      "insight": "First test names, dates and responsibility assignments; a usable record is necessary before automating follow-up.",
+      "post_url": "https://x.com/ElevenLabs/status/2130695211269623915",
+      "source_url": "https://elevenlabs.io/blog/elevenai"
+    },
+    {
+      "title": "Perplexity adds multiplayer collaboration for Teammates",
+      "summary": "Perplexity announced multiple Teammates working in a shared Project chat with human coworkers. Project chat is rolling out gradually. Editors can request work, while sensitive-action approvals and usage charges remain with each Teammate owner.",
+      "insight": "A shared agent workflow needs explicit rules for who can request work, who approves it and whose credits pay.",
+      "post_url": "https://x.com/perplexity_ai/status/2130710782535249963",
+      "source_url": "https://www.perplexity.ai/help-center/en/articles/2026120202-multiplayer-teammates"
+    },
+    {
+      "title": "Google AI Ultra pilots access in eligible coding agents",
+      "summary": "A fixed 30-day pilot through January 9, 2027 lets personal Google AI Ultra subscribers connect eligible coding agents using a separate shared monthly allowance. Workspace accounts are not eligible, and existing Google-app limits are unaffected.",
+      "insight": "Subscription portability is being tested with explicit eligibility and quotas. Check data-use terms before using enterprise code.",
+      "post_url": "https://x.com/OfficialLoganK/status/2130793015321215148",
+      "source_url": "https://aistudio.google.com/docs/google-ai-plan-in-other-apps"
+    },
+    {
+      "title": "FLUX 3.1 Video combines image, video and audio references",
+      "summary": "Black Forest Labs introduced FLUX 3.1 Video for generation with sound from mixed image, clip and audio references, plus editing existing video. OpenRouter also announced availability. BFL advises short shots with a small number of clearly assigned references for consistency.",
+      "insight": "Test existing product assets with motion and audio references, checking identity, product details and the role of each input.",
+      "post_url": "https://x.com/OpenRouter/status/2130726049822712066",
+      "source_url": "https://bfl.ai/blog/flux-3-1-video"
+    },
+    {
+      "title": "Mazda and OpenAI turn engineering guidelines into Codex skills",
+      "summary": "OpenAI described research with Mazda using Astra in Codex to iterate designs through existing CAD and simulation tools. Results are simulation findings. One local aerodynamic improvement initially increased whole-vehicle drag, leading to broader optimization.",
+      "insight": "Domain guidelines can become executable skills, but evaluation must measure the complete system rather than a convenient local metric.",
+      "post_url": "https://x.com/OpenAI/status/2130698932653363576",
+      "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra/"
+    },
+    {
+      "title": "Anthropic studies pretraining contributions to misalignment",
+      "summary": "Anthropic published evidence connecting pretraining data with harmful outputs, backdoors and false beliefs in its models. Standard post-training did not reliably remove all studied behaviors. The researchers recommend filtering high-risk pretraining data as a partial mitigation.",
+      "insight": "The findings concern specific experiments and evaluations; data filtering is not a complete safety guarantee.",
+      "post_url": "https://x.com/AnthropicAI/status/2130790798488994004",
+      "source_url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+    },
+    {
+      "title": "OpenAI publishes a study of inference energy and water use",
+      "summary": "OpenAI released a report based on July 2026 requests and records covering a portion of its inference capacity. It separates electricity, direct cooling water and electricity-related water use, and reports medians, means and higher-use queries.",
+      "insight": "Resource-use claims need a task mix, sample boundary and consistent accounting method; a typical query does not represent every AI workload.",
+      "post_url": "https://x.com/OpenAI/status/2130769873542205743",
+      "source_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+    }
+  ]
+}
