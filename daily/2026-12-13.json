@@ -1,0 +1,68 @@
+{
+  "coverage": "December 11, 2026 · Pacific time · 9 selected updates",
+  "stories": [
+    {
+      "title": "GPT-6.3 Astra adds native audio and video understanding",
+      "summary": "OpenAI released GPT-6.3 Astra for coding, visual design and professional work, with native audio and video understanding. Astra usage on Plus, Pro and Business is increasing to three times the GPT-6.2 Astra allowance on the same plan.",
+      "insight": "Compare a representative task on quality, rework and elapsed time; benchmark gains do not guarantee the same result in every workflow.",
+      "post_url": "https://x.com/OpenAI/status/2131466959531442389",
+      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "title": "HeyGen connects video creation with social publishing",
+      "summary": "HeyGen announced direct publishing to TikTok, Instagram, YouTube and LinkedIn, with immediate posting or calendar scheduling from one interface.",
+      "insight": "The workflow extends from production into distribution. Check each channel connection, accepted format and publishing options before using it.",
+      "post_url": "https://x.com/HeyGen/status/2131448950498709618",
+      "source_url": "https://app.heygen.com/publish"
+    },
+    {
+      "title": "Workflow example: three models build a product landing page",
+      "summary": "OpenRouter shared a desk-lamp page workflow using Gemini 4 Neon for research and copy, Nano Banana 3 for product imagery, and Claude Fable 5.2 with OpenDesign for design and frontend work. The underlying tutorial is dated December 10.",
+      "insight": "The useful pattern is task specialization with intermediate review. This demonstration still requires human editing and is not a universal performance comparison.",
+      "post_url": "https://x.com/OpenRouter/status/2131430073182134451",
+      "source_url": "https://openrouter.ai/blog/tutorials/multi-model-landing-page-mcp/"
+    },
+    {
+      "title": "Liquid AI releases its lightweight d1.3 decision model",
+      "summary": "Liquid AI announced d1.3 on Liquid Console for policy-guided decisions, ranking options and extracting information. The company describes it as faster and cheaper than d1.3-ultra; OpenRouter and Vercel availability is still forthcoming.",
+      "insight": "Separate recurring classification and ranking from general chat, then evaluate accuracy and cost on representative examples.",
+      "post_url": "https://x.com/LiquidAI/status/2131463995601367494",
+      "source_url": "https://x.com/LiquidAI/status/2131463995601367494"
+    },
+    {
+      "title": "Meta PSIVal evaluates personal agents over simulated months",
+      "summary": "Meta introduced PSIVal, a benchmark of personal-agent behavior across changing simulated weeks and months. In its initial 37-scenario suite, its strongest model achieved a 27.6% pass rate per run.",
+      "insight": "This is a specific simulated evaluation, not a real-world success rate. It highlights memory, changing plans and sustained execution beyond a single task.",
+      "post_url": "https://x.com/alexandr_wang/status/2131448634575376877",
+      "source_url": "https://research.meta.ai/blog/psival"
+    },
+    {
+      "title": "Unitree open-sources RobotSkills for physical tasks",
+      "summary": "Unitree published RobotSkills, a library combining SKILL.md instructions and code tools for compatible robots and agent harnesses. Examples include painting, board games and desk tidying.",
+      "insight": "A reusable skill interface is reaching physical execution. Demonstrations on supported hardware do not establish reliability in every environment.",
+      "post_url": "https://x.com/UnitreeRobotics/status/2131336838388515136",
+      "source_url": "https://github.com/unitreerobotics/unitree_robotskills"
+    },
+    {
+      "title": "Thinking Machines releases Inkling 2 Mini Base",
+      "summary": "Thinking Machines released the open-weight base checkpoint behind Inkling 2 Mini through Hugging Face and Tinker, enabling research into how post-training shapes model character and behavior.",
+      "insight": "A base checkpoint supports research and customization; it should not be confused with a ready-to-use instruction-following assistant.",
+      "post_url": "https://x.com/thinkymachines/status/2131512385060155713",
+      "source_url": "https://thinkingmachines.ai/news/inkling-2-mini-base/"
+    },
+    {
+      "title": "DeepMind studies faster congestion relief for power grids",
+      "summary": "CANOS-PST and CANOS-Switch use physics-constrained models to propose settings for existing grid hardware. In simulated networks, they find congestion-relief options in milliseconds. Live control-room deployment still requires expert evaluation and offline testing.",
+      "insight": "Embedding physical constraints can accelerate optimization, while simulation results are not yet operational savings.",
+      "post_url": "https://x.com/GoogleDeepMind/status/2131403865073274908",
+      "source_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+    },
+    {
+      "title": "Anthropic launches a podcast with two opening episodes",
+      "summary": "Inside Anthropic launched with two December 11 episodes: an introduction to the company and a discussion of AI-assisted scientific discovery, featuring researchers and builders inside the lab.",
+      "insight": "This adds a primary long-form source for research process and internal debates, while remaining the company’s own account.",
+      "post_url": "https://x.com/AnthropicAI/status/2131398848014888976",
+      "source_url": "https://www.anthropic.com/podcast"
+    }
+  ]
+}
