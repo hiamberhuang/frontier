@@ -1,0 +1,40 @@
+{
+  "coverage": "December 11–12, 2026 · Pacific time · weekend edition · 5 selected updates",
+  "stories": [
+    {
+      "title": "Gemini Transcribe gets a practical workflow guide",
+      "summary": "After the December 10 release of Gemini Transcribe 1 and Transcribe Live 1, Google engineer Philipp Schmid shared December 11 examples for meeting notes, specialized vocabulary and phone-line voice agents. Batch recordings and live audio use different models.",
+      "insight": "Try a representative interview to check names, jargon and overlapping speakers before incorporating transcription into a meeting or caption workflow.",
+      "post_url": "https://x.com/_philschmid/status/2131341530501877865",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    },
+    {
+      "title": "HeyGen joins the SynthID provenance ecosystem",
+      "summary": "HeyGen shared its SynthID collaboration with Google DeepMind on December 11. Google’s December 10 update says SynthID Detector checks uploaded images, video and audio for both watermarks and C2PA Content Credentials, with HeyGen joining its partners.",
+      "insight": "Provenance signals can support media review. An absent marker does not establish that a file is authentic, accurate or free of AI processing.",
+      "post_url": "https://x.com/HeyGen/status/2131499172683780124",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+    },
+    {
+      "title": "Follow-up: Astra 6.3 subscription speeds return to target",
+      "summary": "On December 12, OpenAI’s Thibault Sottiaux reported that GPT-6.3 Astra speeds were back within target. Earlier that day he described degraded default and fast speeds on subscription plans, while saying the API was unaffected. This updates operating status after the model launch.",
+      "insight": "Treat this as the product lead’s point-in-time report; monitor actual task latency and peak-hour performance for your own team.",
+      "post_url": "https://x.com/thsottiaux/status/2131869234397696476",
+      "source_url": "https://x.com/thsottiaux/status/2131814510151516209"
+    },
+    {
+      "title": "Microsoft previews MAI Code 2.1, with Copilot access still ahead",
+      "summary": "Microsoft AI shared MAI Code 2.1’s appearance on Code Arena WebDev on December 11. The company said developer access through GitHub Copilot and Microsoft Foundry was coming soon, rather than announcing broad availability.",
+      "insight": "A public demonstration and product access are separate milestones. Evaluate completion quality and rework on a real repository when access opens.",
+      "post_url": "https://x.com/MicrosoftAI/status/2131437727187099911",
+      "source_url": "https://x.com/MicrosoftAI/status/2131437727187099911"
+    },
+    {
+      "title": "Workflow example: a coffee-brand concept on Firefly Boards",
+      "summary": "Adobe Firefly shared a December 11 tutorial that moves from a coffee-brand moodboard to generated images, a product scene and a transition video on one canvas. This is a workflow demonstration, not a new feature launch.",
+      "insight": "Use a single brief across the assets and review visual and message consistency before scaling production.",
+      "post_url": "https://x.com/AdobeFirefly/status/2131528631205662867",
+      "source_url": "https://x.com/AdobeFirefly/status/2131528631205662867"
+    }
+  ]
+}
