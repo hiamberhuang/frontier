@@ -1,0 +1,26 @@
+{
+  "coverage": "December 13, 2026 · Pacific time · 3 builder updates · partial source coverage",
+  "stories": [
+    {
+      "title": "Astra animation experiments combine generated images with code",
+      "summary": "Simon Willison documented his GPT-6.3 Astra experiments on December 13, sharing build materials for an animation assembled from generated images and code. His separate Blender experiment also exposed disconnected motion and incomplete off-camera geometry.",
+      "insight": "The useful pattern is an editable combination of assets and code. A successful clip does not establish reliable animation or complete 3D geometry across a project.",
+      "post_url": "https://x.com/simonw/status/2132238660703842669",
+      "source_url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+    },
+    {
+      "title": "An interactive atlas explores AI hypotheses across 1,012 industries",
+      "summary": "Ethan Mollick shared an Astra-generated industrial atlas covering 1,012 NAICS industries. The interactive site lets readers browse scenarios for AI and robotics, while explicitly labeling the scenarios as hypotheses rather than validated business opportunities.",
+      "insight": "Use the atlas to generate interview questions, then check real demand, constraints and feasibility with practitioners in a specific industry.",
+      "post_url": "https://x.com/emollick/status/2132220571727618099",
+      "source_url": "https://industrial-atlas.netlify.app/"
+    },
+    {
+      "title": "Builder update: Datasette adds Bluesky sign-in and an illustrated guide",
+      "summary": "Simon Willison shared a walkthrough of the new datasette-auth-atproto plugin, which enables Bluesky sign-in to Datasette. The illustrated transcript explains that authenticating a user and granting access to a database are separate steps.",
+      "insight": "Keep identity and permissions separate when sharing data tools. The screenshot-and-transcript format is also a useful way to make a product demonstration searchable.",
+      "post_url": "https://x.com/simonw/status/2132181246231060504",
+      "source_url": "https://datasette.io/videos/day-12-bluesky"
+    }
+  ]
+}
